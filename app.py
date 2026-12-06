@@ -22,8 +22,8 @@ import pipeline as P
 # =============================================================================
 JUDUL = 'Klasifikasi Penyakit Parkinson dari Sinyal Smartwatch (PADS) dengan Hybrid TCN-BiLSTM'
 SUBJUDUL = 'Dashboard hasil Tugas Akhir · demo prediksi dari file sinyal .bin'
-PENULIS = 'Nama Mahasiswa · NIM'                 # <- ganti
-INSTANSI = 'Program Studi · Universitas'          # <- ganti
+PENULIS = 'Risma Febriyanti · 103052300111'                 # <- ganti
+INSTANSI = 'S1 Data Science · Telkom University'          # <- ganti
 
 TEMUAN = [
     'Model usulan (mode A: sinyal + ekstraksi ciri, Hybrid TCN-BiLSTM, ensemble 5 seed) mencapai **accuracy 60,6%**, '
