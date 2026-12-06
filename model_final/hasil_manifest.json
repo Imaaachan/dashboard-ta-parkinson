@@ -1,0 +1,346 @@
+[
+ {
+  "type": "table",
+  "section": "data",
+  "section_title": "1. Data & Spesifikasi",
+  "title": "Spesifikasi data",
+  "caption": "",
+  "file": "tables/data_spesifikasi_data.csv"
+ },
+ {
+  "type": "table",
+  "section": "data",
+  "section_title": "1. Data & Spesifikasi",
+  "title": "Jumlah subjek per kelas dan split",
+  "caption": "",
+  "file": "tables/data_jumlah_subjek_per_kelas_dan_split.csv"
+ },
+ {
+  "type": "fig",
+  "section": "eda",
+  "section_title": "2. Eksplorasi Data (EDA)",
+  "title": "Distribusi kelas",
+  "caption": "Kelas Parkinson paling banyak (±59%). Ketidakseimbangan ini diatasi dengan bobot kelas saat training, dan metrik utama memakai rata-rata per kelas (macro) agar kelas kecil tetap dihitung adil.",
+  "file": "figures/eda_distribusi_kelas.png"
+ },
+ {
+  "type": "fig",
+  "section": "eda",
+  "section_title": "2. Eksplorasi Data (EDA)",
+  "title": "Demografi subjek",
+  "caption": "Gambaran karakteristik subjek per kelas dari metadata (tidak dipakai sebagai input model).",
+  "file": "figures/eda_demografi.png"
+ },
+ {
+  "type": "fig",
+  "section": "eda",
+  "section_title": "2. Eksplorasi Data (EDA)",
+  "title": "Contoh sinyal mentah (tugas Relaxed1)",
+  "caption": "Satu subjek \"tipikal\" per kelas (amplitudo giroskop median di kelasnya), pergelangan dengan daya 4–6 Hz terbesar. Sumbu X/Y/Z digambar terpisah. Pada tugas istirahat, tremor Parkinson tampak sebagai osilasi ritmis.",
+  "file": "figures/eda_contoh_sinyal.png"
+ },
+ {
+  "type": "fig",
+  "section": "eda",
+  "section_title": "2. Eksplorasi Data (EDA)",
+  "title": "Spektrum frekuensi (PSD Welch) per kelas",
+  "caption": "Garis = rata-rata log daya per kelas, area = ±1 standard error. Pita merah muda 4–6 Hz (tremor istirahat khas Parkinson), pita biru 8–12 Hz (tremor aksi/esensial). Perbedaan kelas di pita-pita ini adalah dasar ekstraksi ciri frekuensi.",
+  "file": "figures/eda_psd_per_kelas.png"
+ },
+ {
+  "type": "fig",
+  "section": "eda",
+  "section_title": "2. Eksplorasi Data (EDA)",
+  "title": "Daya pita tremor 4–6 Hz per tugas dan kelas",
+  "caption": "Nilai = log10 daya 4–6 Hz kelas tersebut dikurangi rata-rata ketiga kelas pada tugas yang sama. Merah = lebih tinggi dari rata-rata. Tugas dengan kontras paling besar adalah tugas yang paling informatif.",
+  "file": "figures/eda_heatmap_tremor_tugas.png"
+ },
+ {
+  "type": "fig",
+  "section": "eda",
+  "section_title": "2. Eksplorasi Data (EDA)",
+  "title": "Amplitudo gerakan dan asimetri kiri–kanan",
+  "caption": "RMS = besar gerakan rata-rata seluruh kanal sensor tersebut. Asimetri = seberapa berbeda gerakan tangan kiri dan kanan (Parkinson sering dimulai di satu sisi tubuh). Kotak = kuartil 1–3, garis = median.",
+  "file": "figures/eda_amplitudo_asimetri.png"
+ },
+ {
+  "type": "fig",
+  "section": "feat",
+  "section_title": "4. Ekstraksi Ciri",
+  "title": "Fitur paling pembeda (ANOVA F)",
+  "caption": "Skor F tinggi = rata-rata nilai fitur sangat berbeda antar kelas dibanding variasi di dalam kelas. Grafik kanan atas menunjukkan frekuensi mana yang paling membedakan kelas; kanan bawah menunjukkan tugas mana yang paling informatif.",
+  "file": "figures/feat_kepentingan_fitur.png"
+ },
+ {
+  "type": "table",
+  "section": "feat",
+  "section_title": "4. Ekstraksi Ciri",
+  "title": "10 fitur dengan skor ANOVA F tertinggi",
+  "caption": "",
+  "file": "tables/feat_10_fitur_dengan_skor_anova_f_tertinggi.csv"
+ },
+ {
+  "type": "fig",
+  "section": "feat",
+  "section_title": "4. Ekstraksi Ciri",
+  "title": "Peta 2D fitur (t-SNE)",
+  "caption": "Setiap titik = satu subjek. Semakin terpisah warnanya, semakin mudah kelas dibedakan dari fitur. Tumpang tindih yang besar (terutama Parkinson dan DD) menjelaskan mengapa klasifikasi 3 kelas ini sulit.",
+  "file": "figures/feat_tsne_fitur.png"
+ },
+ {
+  "type": "fig",
+  "section": "feat",
+  "section_title": "4. Ekstraksi Ciri",
+  "title": "Contoh sekuens ciri (input mode C)",
+  "caption": "Satu ciri (daya pita tremor 4–6 Hz) dari kanal giroskop tugas istirahat, dihitung per frame 128 sampel yang bergeser tiap 32 sampel. Sumbu horizontal = waktu, sehingga TCN-BiLSTM bisa membaca perubahan ciri dari frame ke frame. Input mode C berisi 11 ciri seperti ini untuk setiap kanal.",
+  "file": "figures/feat_sekuens_ciri.png"
+ },
+ {
+  "type": "fig",
+  "section": "prep",
+  "section_title": "3. Preprocessing: Normalisasi & Windowing",
+  "title": "Mengapa normalisasi global?",
+  "caption": "Z-score per subjek membuat sinyal Parkinson dan Healthy berskala sama, sehingga informasi \"seberapa besar getarannya\" hilang. Z-score global memakai satu patokan dari seluruh data train, sehingga perbedaan amplitudo antar subjek tetap terlihat.",
+  "file": "figures/prep_ilustrasi_normalisasi.png"
+ },
+ {
+  "type": "fig",
+  "section": "prep",
+  "section_title": "3. Preprocessing: Normalisasi & Windowing",
+  "title": "Ilustrasi windowing",
+  "caption": "Atas: saat training, setiap epoch mengambil potongan acak baru dari setiap subjek (augmentasi). Bawah: saat evaluasi, sinyal dipotong rapi dan prediksi semua potongan dirata-rata menjadi satu diagnosis per subjek.",
+  "file": "figures/prep_ilustrasi_windowing.png"
+ },
+ {
+  "type": "fig",
+  "section": "train",
+  "section_title": "5. Proses Training & Tuning",
+  "title": "Proses tuning hyperparameter (Random Search)",
+  "caption": "Batang = skor tiap kombinasi hyperparameter yang dicoba (1 seed). Titik hitam = 3 kombinasi terbaik yang diulang dengan 3 seed. Skor tinggi satu kali bisa karena kebetulan, sehingga pemilihan memakai rata-rata.",
+  "file": "figures/train_tuning.png"
+ },
+ {
+  "type": "table",
+  "section": "train",
+  "section_title": "5. Proses Training & Tuning",
+  "title": "Hyperparameter terpilih tiap mode",
+  "caption": "",
+  "file": "tables/train_hyperparameter_terpilih_tiap_mode.csv"
+ },
+ {
+  "type": "table",
+  "section": "train",
+  "section_title": "5. Proses Training & Tuning",
+  "title": "Spesifikasi model final (sensor gabungan)",
+  "caption": "",
+  "file": "tables/train_spesifikasi_model_final__sensor_gabungan.csv"
+ },
+ {
+  "type": "fig",
+  "section": "train",
+  "section_title": "5. Proses Training & Tuning",
+  "title": "Kurva training model final (sensor gabungan, seed pertama)",
+  "caption": "Atas: loss train terus turun; loss validasi turun lalu naik saat model mulai menghafal data train (overfitting). Garis putus-putus = epoch dengan loss validasi terendah; bobot dari epoch ini yang dipakai (early stopping). Bawah: recall dan AUC validasi per epoch, serta learning rate yang diturunkan otomatis saat validasi tidak membaik.",
+  "file": "figures/train_kurva_training.png"
+ },
+ {
+  "type": "fig",
+  "section": "train",
+  "section_title": "5. Proses Training & Tuning",
+  "title": "Loss validasi untuk setiap seed",
+  "caption": "Seed berbeda = bobot awal dan urutan data acak berbeda. Kurva yang berbeda-beda menunjukkan mengapa hasil dilaporkan sebagai rata-rata beberapa seed.",
+  "file": "figures/train_kurva_antar_seed.png"
+ },
+ {
+  "type": "table",
+  "section": "val",
+  "section_title": "6. Hasil Data Validasi",
+  "title": "Validasi: mode × sensor (mean ± std seed 42–44)",
+  "caption": "",
+  "file": "tables/val_validasi__mode___sensor__mean___std_seed_42_44.csv"
+ },
+ {
+  "type": "fig",
+  "section": "val",
+  "section_title": "6. Hasil Data Validasi",
+  "title": "Mode input × sensor (validasi)",
+  "caption": "Baris = jenis input, kolom = sensor yang dipakai. Warna lebih gelap = lebih baik.",
+  "file": "figures/val_heatmap_mode_sensor_val.png"
+ },
+ {
+  "type": "table",
+  "section": "val",
+  "section_title": "6. Hasil Data Validasi",
+  "title": "Validasi: tiga mode input (sensor gabungan, ensemble 5 seed)",
+  "caption": "",
+  "file": "tables/val_validasi__tiga_mode_input__sensor_gabungan__ensemble_5_seed.csv"
+ },
+ {
+  "type": "table",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Test: tiga mode input (sensor gabungan, ensemble 5 seed)",
+  "caption": "",
+  "file": "tables/test_test__tiga_mode_input__sensor_gabungan__ensemble_5_seed.csv"
+ },
+ {
+  "type": "table",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Test per kelas (sensor gabungan, ensemble)",
+  "caption": "",
+  "file": "tables/test_test_per_kelas__sensor_gabungan__ensemble.csv"
+ },
+ {
+  "type": "fig",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Validasi vs test per mode input — semua metrik (sensor gabungan, ensemble)",
+  "caption": "Batang pucat = validasi, batang berwarna = test. Selisih besar antara validasi dan test menandakan model kurang mampu menggeneralisasi ke subjek baru.",
+  "file": "figures/test_mode_val_vs_test.png"
+ },
+ {
+  "type": "fig",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Confusion matrix (test)",
+  "caption": "Baris = kelas sebenarnya, kolom = tebakan model. Diagonal = tebakan benar. Persentase dihitung per baris (= recall kelas tersebut).",
+  "file": "figures/test_confusion_matrix_test.png"
+ },
+ {
+  "type": "fig",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Kurva ROC per kelas (test)",
+  "caption": "Semakin melengkung ke kiri atas, semakin baik model membedakan kelas tersebut dari kelas lainnya. Garis putus-putus = tebakan acak (AUC 0,5).",
+  "file": "figures/test_roc_test.png"
+ },
+ {
+  "type": "fig",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Interval kepercayaan 95% (bootstrap, test)",
+  "caption": "Titik = nilai test, garis = rentang yang masuk akal jika penelitian diulang dengan subjek lain. Jika garis dua mode banyak bertumpuk, perbedaannya belum bisa dipastikan.",
+  "file": "figures/test_ci_bootstrap_test.png"
+ },
+ {
+  "type": "table",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Uji beda antar mode (bootstrap berpasangan, test)",
+  "caption": "",
+  "file": "tables/test_uji_beda_antar_mode__bootstrap_berpasangan__test.csv"
+ },
+ {
+  "type": "table",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Mode input × sensor (mean ± std seed 42–44)",
+  "caption": "",
+  "file": "tables/test_mode_input___sensor__mean___std_seed_42_44.csv"
+ },
+ {
+  "type": "fig",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Mode input × sensor (test)",
+  "caption": "Perbandingan akselerometer saja, giroskop saja, dan gabungan untuk setiap jenis input (rata-rata seed 42–44).",
+  "file": "figures/test_heatmap_mode_sensor_test.png"
+ },
+ {
+  "type": "table",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Ablation 9 skenario: sensor × arsitektur, 3 mode (mean ± std 3 seed)",
+  "caption": "",
+  "file": "tables/test_ablation_9_skenario__sensor___arsitektur__3_mode__mean___std.csv"
+ },
+ {
+  "type": "fig",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Ablation 9 skenario: arsitektur × sensor (test)",
+  "caption": "Baris = arsitektur, kolom = sensor; satu baris panel per mode input. Nilai = rata-rata 3 seed model tunggal. Sel kanan bawah pada panel mode A = model usulan.",
+  "file": "figures/test_ablasi9_heatmap_test.png"
+ },
+ {
+  "type": "fig",
+  "section": "test",
+  "section_title": "7. Hasil Data Test",
+  "title": "Ablation 9 skenario — semua metrik (test, mean ± std 3 seed)",
+  "caption": "Nomor skenario mengikuti rancangan penelitian (1–3 akselerometer, 4–6 giroskop, 7–9 gabungan). Area kuning = skenario 9 (Hybrid, gabungan).",
+  "file": "figures/test_ablasi9_semua_metrik_test.png"
+ },
+ {
+  "type": "table",
+  "section": "steps",
+  "section_title": "8. Ablasi Bertahap",
+  "title": "Ablasi bertahap: semua metrik per tahap (mean ± std 3 seed; S8 = ensemble)",
+  "caption": "",
+  "file": "tables/steps_ablasi_bertahap__semua_metrik_per_tahap__mean___std_3_seed.csv"
+ },
+ {
+  "type": "table",
+  "section": "steps",
+  "section_title": "8. Ablasi Bertahap",
+  "title": "Perubahan setiap tahap dibanding tahap sebelumnya (Δ rata-rata)",
+  "caption": "Nilai positif = langkah tersebut menaikkan metrik dibanding tahap sebelumnya.",
+  "file": "tables/steps_perubahan_setiap_tahap_dibanding_tahap_sebelumnya__δ_rata_ra.csv"
+ },
+ {
+  "type": "fig",
+  "section": "steps",
+  "section_title": "8. Ablasi Bertahap",
+  "title": "Ablasi bertahap S0 → S8: semua metrik",
+  "caption": "Setiap titik = satu tahap (mean ± std 3 seed; S8 = ensemble 5 seed). S0 = Rancangan dasar · S1 = + Z-score global · S2 = + Windowing 512 · S3 = + Augmentasi · S4 = + Ekstraksi ciri (4.620) · S5 = + Seleksi ANOVA (k=2048) · S6 = + Label smoothing · S7 = + Hyperparameter hasil tuning · S8 = + Ensemble 5 seed",
+  "file": "figures/steps_tahap_semua_metrik.png"
+ },
+ {
+  "type": "fig",
+  "section": "steps",
+  "section_title": "8. Ablasi Bertahap",
+  "title": "Kontribusi setiap langkah (Δ terhadap tahap sebelumnya)",
+  "caption": "Hijau = langkah menaikkan metrik, merah = menurunkan. Langkah yang hijau di validasi dan test adalah langkah yang paling relevan.",
+  "file": "figures/steps_tahap_kontribusi.png"
+ },
+ {
+  "type": "table",
+  "section": "steps",
+  "section_title": "8. Ablasi Bertahap",
+  "title": "Leave-one-out: model final tanpa satu langkah (mean 3 seed)",
+  "caption": "",
+  "file": "tables/steps_leave_one_out__model_final_tanpa_satu_langkah__mean_3_seed.csv"
+ },
+ {
+  "type": "fig",
+  "section": "steps",
+  "section_title": "8. Ablasi Bertahap",
+  "title": "Leave-one-out: dampak menghapus satu langkah",
+  "caption": "Nilai = metrik varian dikurangi metrik model final. Merah (negatif) = menghapus langkah itu menurunkan hasil, artinya langkah tersebut penting.",
+  "file": "figures/steps_loo_kontribusi.png"
+ },
+ {
+  "type": "table",
+  "section": "binary",
+  "section_title": "9. Perbandingan Biner (seperti Varghese et al.)",
+  "title": "Perbandingan biner dengan paper Varghese et al. (2024)",
+  "caption": "Angka 91,16% pada paper dicapai dengan gabungan smartwatch + kuesioner gejala non-motorik; dengan smartwatch saja 78,99% (PD vs HC) dan 69,18% (PD vs DD). Paper memakai nested 5-fold CV pada semua subjek, sedangkan baris \"test\" di sini memakai hold-out test.",
+  "file": "tables/binary_perbandingan_biner_dengan_paper_varghese_et_al___2024.csv"
+ },
+ {
+  "type": "fig",
+  "section": "binary",
+  "section_title": "9. Perbandingan Biner (seperti Varghese et al.)",
+  "title": "Balanced accuracy biner: model kita vs paper Varghese et al. (2024)",
+  "caption": "Oranye = model 3 kelas yang dievaluasi sebagai biner; biru = model yang dilatih khusus biner; abu tua = LogReg; abu muda = angka paper. Garis = simpangan baku (antar seed atau antar fold).",
+  "file": "figures/binary_biner_vs_paper.png"
+ },
+ {
+  "type": "fig",
+  "section": "binary",
+  "section_title": "9. Perbandingan Biner (seperti Varghese et al.)",
+  "title": "Confusion matrix tugas biner (test)",
+  "caption": "Perbandingan model 3 kelas yang dibaca sebagai biner dan model yang dilatih khusus untuk tugas biner tersebut.",
+  "file": "figures/binary_biner_confusion.png"
+ }
+]
