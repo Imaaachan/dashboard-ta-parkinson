@@ -1,0 +1,4 @@
+,Model,Input,Jumlah parameter
+A. Sinyal + ekstraksi ciri,Hybrid TCN-BiLSTM,Sinyal: 512 sampel × 132 kanal + 2048 ciri global,718915
+B. Sinyal saja,Hybrid TCN-BiLSTM,Sinyal: 256 sampel × 132 kanal,499619
+C. Ekstraksi ciri saja,Hybrid TCN-BiLSTM,Sekuens ciri: 27 frame × 1024 dimensi (frame 128 sampel),975875

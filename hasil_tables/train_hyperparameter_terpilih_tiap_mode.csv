@@ -1,0 +1,16 @@
+,A. Sinyal + ekstraksi ciri,B. Sinyal saja,C. Ekstraksi ciri saja
+aug_noise,0.0,0.0,0.0
+aug_scale,0.15,0.15,0.0
+dilation,2,8,4
+dropout,0.282,0.378,0.349
+feat_k,2048,0,1024
+frame_len,-,-,128
+input,-,-,fseq
+kernel_size,5,5,3
+label_smoothing,0.1,0.1,0.1
+lr,0.0002964215127815152,0.00032853239078403364,0.00018105007999587075
+lstm_units,96,96,96
+norm,global,global,-
+pool,4,2,1
+tcn_filters,128,96,128
+win,512,256,0

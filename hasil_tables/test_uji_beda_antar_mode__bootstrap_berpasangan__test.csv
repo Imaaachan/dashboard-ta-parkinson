@@ -1,0 +1,9 @@
+Perbandingan,Metrik,Selisih,95% CI,Kesimpulan
+A. Sinyal + ekstraksi ciri  vs  B. Sinyal saja,Recall,0.08468717790668394,[-0.029 – 0.202],belum nyata (CI mencakup 0)
+A. Sinyal + ekstraksi ciri  vs  B. Sinyal saja,ROC-AUC,0.13536923408520574,[0.049 – 0.226],berbeda nyata
+A. Sinyal + ekstraksi ciri  vs  C. Ekstraksi ciri saja,Recall,-0.03919422557349609,[-0.111 – 0.025],belum nyata (CI mencakup 0)
+A. Sinyal + ekstraksi ciri  vs  C. Ekstraksi ciri saja,ROC-AUC,-0.016083598227783966,[-0.056 – 0.027],belum nyata (CI mencakup 0)
+C. Ekstraksi ciri saja  vs  B. Sinyal saja,Recall,0.12388140348018002,[0.001 – 0.247],berbeda nyata
+C. Ekstraksi ciri saja  vs  B. Sinyal saja,ROC-AUC,0.1514528323129897,[0.063 – 0.245],berbeda nyata
+A. Sinyal + ekstraksi ciri  vs  Pembanding: LogReg (ciri),Recall,-0.05531911172119859,[-0.146 – 0.038],belum nyata (CI mencakup 0)
+A. Sinyal + ekstraksi ciri  vs  Pembanding: LogReg (ciri),ROC-AUC,-0.03509291604827109,[-0.090 – 0.015],belum nyata (CI mencakup 0)

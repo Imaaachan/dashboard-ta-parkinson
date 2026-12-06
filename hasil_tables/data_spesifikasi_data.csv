@@ -1,0 +1,11 @@
+,Nilai
+Dataset,"PADS (Parkinson's Disease Smartwatch), PhysioNet"
+Jumlah subjek,469 subjek
+Kelas,"0 = Healthy, 1 = Parkinson's, 2 = Others (DD)"
+Frekuensi sampling,100 Hz
+Panjang sinyal,976 sampel (9.76 detik) per tugas
+Jumlah kanal,132 = 11 tugas × 2 pergelangan × 2 sensor × 3 sumbu
+11 tugas,"Relaxed1, Relaxed2, RelaxedTask1, RelaxedTask2, StretchHold, HoldWeight, DrinkGlas, CrossArms, TouchNose, Entrainment1, Entrainment2"
+Sensor,"Akselerometer (66 kanal, satuan g) dan Giroskop (66 kanal, rad/s)"
+Train / Validasi / Test,"328 / 70 / 71 subjek (70/15/15, per subjek)"
+Bobot kelas (dari train),"Healthy = 1.988, Parkinson's = 0.578, Others (DD) = 1.302"

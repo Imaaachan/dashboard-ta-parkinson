@@ -1,0 +1,15 @@
+Tugas,Sumber,Balanced accuracy,Accuracy,Sensitivitas PD (recall),Spesifisitas,Precision PD,F1 PD,Macro F1,ROC-AUC
+PD vs HC,"Model 3 kelas (usulan), dievaluasi biner — test",0.768,0.792,0.81,0.727,0.919,0.861,0.727,0.885
+PD vs HC,"Model biner (usulan), ensemble 5 seed — test",0.759,0.83,0.881,0.636,0.902,0.892,0.75,0.872
+PD vs HC,"Model biner (usulan), per seed — test",0.758 ± 0.031,0.808 ± 0.022,0.843 ± 0.032,0.673 ± 0.073,0.908 ± 0.017,0.874 ± 0.016,0.733 ± 0.026,0.860 ± 0.026
+PD vs HC,LogReg biner (ciri) — test,0.804,0.849,0.881,0.727,0.925,0.902,0.785,0.903
+PD vs HC,"Model biner (usulan), 5-fold CV semua subjek",0.823 ± 0.059,0.851 ± 0.036,0.873 ± 0.030,0.772 ± 0.108,0.931 ± 0.032,0.901 ± 0.024,0.798 ± 0.051,0.896 ± 0.054
+PD vs HC,Varghese 2024 — smartwatch saja,0.79,-,0.946,-,0.9,0.922,-,-
+PD vs HC,Varghese 2024 — smartwatch + kuesioner,0.912,-,0.924,-,0.97,0.946,-,-
+PD vs DD,"Model 3 kelas (usulan), dievaluasi biner — test",0.639,0.717,0.833,0.444,0.778,0.805,0.645,0.739
+PD vs DD,"Model biner (usulan), ensemble 5 seed — test",0.679,0.75,0.857,0.5,0.8,0.828,0.687,0.775
+PD vs DD,"Model biner (usulan), per seed — test",0.678 ± 0.045,0.713 ± 0.057,0.767 ± 0.092,0.589 ± 0.083,0.813 ± 0.029,0.787 ± 0.054,0.670 ± 0.050,0.748 ± 0.046
+PD vs DD,LogReg biner (ciri) — test,0.758,0.817,0.905,0.611,0.844,0.874,0.77,0.787
+PD vs DD,"Model biner (usulan), 5-fold CV semua subjek",0.725 ± 0.027,0.749 ± 0.042,0.783 ± 0.071,0.667 ± 0.051,0.851 ± 0.016,0.814 ± 0.037,0.712 ± 0.036,0.741 ± 0.022
+PD vs DD,Varghese 2024 — smartwatch saja,0.692,-,0.536,-,0.611,0.568,-,-
+PD vs DD,Varghese 2024 — smartwatch + kuesioner,0.724,-,0.677,-,0.549,0.605,-,-
