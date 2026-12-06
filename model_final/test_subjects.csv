@@ -1,0 +1,72 @@
+id,file,label,kelas
+1,001_ml.bin,0,Healthy
+12,012_ml.bin,1,Parkinson's
+16,016_ml.bin,2,Others (DD)
+20,020_ml.bin,1,Parkinson's
+23,023_ml.bin,2,Others (DD)
+25,025_ml.bin,1,Parkinson's
+26,026_ml.bin,1,Parkinson's
+32,032_ml.bin,2,Others (DD)
+34,034_ml.bin,0,Healthy
+43,043_ml.bin,2,Others (DD)
+46,046_ml.bin,0,Healthy
+57,057_ml.bin,1,Parkinson's
+61,061_ml.bin,1,Parkinson's
+64,064_ml.bin,2,Others (DD)
+67,067_ml.bin,1,Parkinson's
+71,071_ml.bin,1,Parkinson's
+73,073_ml.bin,1,Parkinson's
+76,076_ml.bin,1,Parkinson's
+77,077_ml.bin,2,Others (DD)
+79,079_ml.bin,2,Others (DD)
+85,085_ml.bin,1,Parkinson's
+94,094_ml.bin,1,Parkinson's
+95,095_ml.bin,1,Parkinson's
+105,105_ml.bin,1,Parkinson's
+114,114_ml.bin,2,Others (DD)
+117,117_ml.bin,2,Others (DD)
+125,125_ml.bin,1,Parkinson's
+138,138_ml.bin,2,Others (DD)
+149,149_ml.bin,1,Parkinson's
+155,155_ml.bin,1,Parkinson's
+156,156_ml.bin,1,Parkinson's
+176,176_ml.bin,2,Others (DD)
+181,181_ml.bin,1,Parkinson's
+194,194_ml.bin,1,Parkinson's
+197,197_ml.bin,1,Parkinson's
+200,200_ml.bin,2,Others (DD)
+204,204_ml.bin,0,Healthy
+209,209_ml.bin,2,Others (DD)
+211,211_ml.bin,1,Parkinson's
+232,232_ml.bin,0,Healthy
+245,245_ml.bin,1,Parkinson's
+248,248_ml.bin,1,Parkinson's
+249,249_ml.bin,1,Parkinson's
+272,272_ml.bin,0,Healthy
+285,285_ml.bin,0,Healthy
+288,288_ml.bin,2,Others (DD)
+291,291_ml.bin,2,Others (DD)
+302,302_ml.bin,2,Others (DD)
+308,308_ml.bin,0,Healthy
+312,312_ml.bin,1,Parkinson's
+313,313_ml.bin,1,Parkinson's
+317,317_ml.bin,2,Others (DD)
+332,332_ml.bin,1,Parkinson's
+353,353_ml.bin,1,Parkinson's
+363,363_ml.bin,1,Parkinson's
+372,372_ml.bin,1,Parkinson's
+383,383_ml.bin,1,Parkinson's
+385,385_ml.bin,1,Parkinson's
+387,387_ml.bin,1,Parkinson's
+394,394_ml.bin,1,Parkinson's
+395,395_ml.bin,1,Parkinson's
+399,399_ml.bin,2,Others (DD)
+413,413_ml.bin,1,Parkinson's
+415,415_ml.bin,1,Parkinson's
+419,419_ml.bin,0,Healthy
+441,441_ml.bin,1,Parkinson's
+449,449_ml.bin,0,Healthy
+455,455_ml.bin,0,Healthy
+460,460_ml.bin,1,Parkinson's
+461,461_ml.bin,1,Parkinson's
+465,465_ml.bin,1,Parkinson's
