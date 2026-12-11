@@ -228,6 +228,25 @@ def halaman_ringkasan():
 # =============================================================================
 # 3. Halaman: Demo prediksi file .bin
 # =============================================================================
+def grafik_sinyal(x, kunci):
+    a, b, c = st.columns(3)
+    task = a.selectbox('Tugas', P.TASKS, key=f'task_{kunci}')
+    wrist = b.selectbox('Pergelangan', list(WRIST), format_func=WRIST.get, key=f'wr_{kunci}')
+    sensor = c.selectbox('Sensor', list(SENSOR), format_func=SENSOR.get, key=f'sn_{kunci}')
+    t = np.arange(P.N_TIMESTEPS) / P.FS
+    fig = go.Figure()
+    for ax_, col in zip('XYZ', ['#2a6fdb', '#e07b39', '#3a9e6f']):
+        ch = P.CHANNELS.index(f'{task}_{wrist}_{sensor}_{ax_}')
+        fig.add_trace(go.Scatter(x=t, y=x[:, ch], name=ax_, mode='lines', line=dict(width=1, color=col)))
+    cfg = muat_model()[0]
+    for s in cfg['window_starts']:
+        fig.add_vrect(x0=s / P.FS, x1=(s + cfg['win']) / P.FS, fillcolor='gray', opacity=0.04, line_width=0)
+    fig.update_xaxes(title='Waktu (detik)'); fig.update_yaxes(title=SENSOR[sensor])
+    st.plotly_chart(fig_style(fig, 330, title=f'{task} · {WRIST[wrist]} · {SENSOR[sensor]}'), width='stretch',
+                    key=f's_{kunci}')
+    st.caption('Area abu-abu tipis = 5 window (512 sampel) yang dibaca model; prediksinya dirata-rata.')
+
+
 def tampil_detail(nama, x, r, label):
     prob = r['prob']; k = int(np.argmax(prob))
     warna = COLORS[k]
@@ -249,22 +268,7 @@ def tampil_detail(nama, x, r, label):
 
     t1, t2, t3 = st.tabs(['📈 Sinyal', '🌊 Spektrum frekuensi', '🪟 Per window'])
     with t1:
-        a, b, c = st.columns(3)
-        task = a.selectbox('Tugas', P.TASKS, key=f'task_{nama}')
-        wrist = b.selectbox('Pergelangan', list(WRIST), format_func=WRIST.get, key=f'wr_{nama}')
-        sensor = c.selectbox('Sensor', list(SENSOR), format_func=SENSOR.get, key=f'sn_{nama}')
-        t = np.arange(P.N_TIMESTEPS) / P.FS
-        fig = go.Figure()
-        for ax_, col in zip('XYZ', ['#2a6fdb', '#e07b39', '#3a9e6f']):
-            ch = P.CHANNELS.index(f'{task}_{wrist}_{sensor}_{ax_}')
-            fig.add_trace(go.Scatter(x=t, y=x[:, ch], name=ax_, mode='lines', line=dict(width=1, color=col)))
-        cfg = muat_model()[0]
-        for i, s in enumerate(cfg['window_starts']):
-            fig.add_vrect(x0=s / P.FS, x1=(s + cfg['win']) / P.FS, fillcolor='gray', opacity=0.04, line_width=0)
-        fig.update_xaxes(title='Waktu (detik)'); fig.update_yaxes(title=SENSOR[sensor])
-        st.plotly_chart(fig_style(fig, 330, title=f'{task} · {WRIST[wrist]} · {SENSOR[sensor]}'), width='stretch',
-                        key=f's_{nama}')
-        st.caption('Area abu-abu tipis = 5 window (512 sampel) yang dibaca model; prediksinya dirata-rata.')
+        grafik_sinyal(x, nama)
     with t2:
         task2 = st.selectbox('Tugas', P.TASKS, key=f'task2_{nama}')
         f, Pw = welch(x.T, fs=P.FS, nperseg=100, axis=-1)
@@ -370,6 +374,36 @@ def halaman_demo():
     else:
         up = st.file_uploader('Unggah satu atau beberapa file .bin', type=['bin'], accept_multiple_files=True)
         files = [(u.name, u.getvalue()) for u in (up or [])]
+        if not files:
+            st.stop()
+
+        # Tahap A — membaca & memvalidasi berkas. Model BELUM dijalankan.
+        terbaca = []
+        for nama, data in files:
+            try:
+                x = P.baca_bin(data)
+            except P.BinError as e:
+                st.error(f'**{nama}** ditolak: {e} Model tidak dijalankan untuk berkas ini.')
+                continue
+            lab = cari_label(nama)
+            st.success(f'**{nama}** terbaca sebagai matriks **{x.shape[0]} × {x.shape[1]}** '
+                       f'({x.shape[0]} sampel × {x.shape[1]} kanal, float32)'
+                       + ('' if lab is None else f' · label asli (test_subjects.csv): **{P.CLASS_NAMES[lab]}**'))
+            terbaca.append((nama, data, x))
+        if not terbaca:
+            st.stop()
+        if len(terbaca) == 1:
+            st.markdown('##### Sinyal berkas')
+            grafik_sinyal(terbaca[0][2], 'pra_' + terbaca[0][0])
+
+        # Tahap B — prediksi dijalankan setelah tombol ditekan
+        kunci = tuple(P.file_hash(d) for _, d, _ in terbaca)
+        if st.session_state.get('sudah_prediksi') != kunci:
+            if not st.button('▶️ Jalankan prediksi', type='primary'):
+                st.stop()
+            st.session_state['sudah_prediksi'] = kunci
+        st.divider()
+        files = [(nama, data) for nama, data, _ in terbaca]
 
     if not files:
         st.stop()
@@ -509,6 +543,13 @@ with st.sidebar:
     st.caption(('✅ Folder model_final ditemukan' if ok else '❌ Folder model_final belum ada') +
                f" · {len(glob.glob(os.path.join(CONTOH_DIR, '*.bin')))} contoh .bin")
     st.caption('Model: Hybrid TCN-BiLSTM, mode A (sinyal + ekstraksi ciri), sensor gabungan, ensemble 5 seed.')
+    if ok:
+        try:
+            _cfg, _pp, _models, _cek = muat_model()
+            st.success(f"✅ {len(_models)} model ensemble + preprocess.npz dimuat · "
+                       f"{sum(c[1] for c in _cek)}/{len(_cek)} cek pipeline lulus")
+        except Exception as e:
+            st.error(f'Model gagal dimuat: {e}')
 
 {'📊 Ringkasan penelitian': halaman_ringkasan, '🔬 Demo prediksi .bin': halaman_demo,
  '⚙️ Spesifikasi & pipeline': halaman_spesifikasi, '🖼️ Galeri hasil': halaman_galeri}[halaman]()
