@@ -1,0 +1,470 @@
+subject_id,label,class,split
+2,2,Others (DD),train
+3,0,Healthy,train
+5,1,Parkinson's,train
+7,2,Others (DD),train
+8,1,Parkinson's,train
+9,1,Parkinson's,train
+11,2,Others (DD),train
+13,1,Parkinson's,train
+14,1,Parkinson's,train
+15,2,Others (DD),train
+21,0,Healthy,train
+22,1,Parkinson's,train
+24,2,Others (DD),train
+27,0,Healthy,train
+28,1,Parkinson's,train
+29,1,Parkinson's,train
+33,1,Parkinson's,train
+35,2,Others (DD),train
+36,2,Others (DD),train
+37,2,Others (DD),train
+38,1,Parkinson's,train
+39,1,Parkinson's,train
+41,1,Parkinson's,train
+42,2,Others (DD),train
+44,2,Others (DD),train
+45,0,Healthy,train
+48,1,Parkinson's,train
+49,1,Parkinson's,train
+50,2,Others (DD),train
+51,1,Parkinson's,train
+52,0,Healthy,train
+53,1,Parkinson's,train
+54,0,Healthy,train
+55,1,Parkinson's,train
+59,1,Parkinson's,train
+60,1,Parkinson's,train
+62,0,Healthy,train
+63,1,Parkinson's,train
+65,1,Parkinson's,train
+66,2,Others (DD),train
+68,1,Parkinson's,train
+69,1,Parkinson's,train
+70,2,Others (DD),train
+72,2,Others (DD),train
+75,2,Others (DD),train
+81,0,Healthy,train
+82,1,Parkinson's,train
+84,0,Healthy,train
+86,1,Parkinson's,train
+88,2,Others (DD),train
+89,1,Parkinson's,train
+90,1,Parkinson's,train
+92,1,Parkinson's,train
+93,1,Parkinson's,train
+96,1,Parkinson's,train
+97,0,Healthy,train
+98,2,Others (DD),train
+99,1,Parkinson's,train
+100,2,Others (DD),train
+101,0,Healthy,train
+103,2,Others (DD),train
+104,2,Others (DD),train
+106,2,Others (DD),train
+107,1,Parkinson's,train
+108,0,Healthy,train
+109,1,Parkinson's,train
+110,2,Others (DD),train
+112,2,Others (DD),train
+113,1,Parkinson's,train
+115,1,Parkinson's,train
+116,1,Parkinson's,train
+119,1,Parkinson's,train
+120,1,Parkinson's,train
+121,0,Healthy,train
+122,1,Parkinson's,train
+123,2,Others (DD),train
+124,2,Others (DD),train
+126,2,Others (DD),train
+128,1,Parkinson's,train
+129,1,Parkinson's,train
+130,2,Others (DD),train
+131,1,Parkinson's,train
+134,0,Healthy,train
+135,1,Parkinson's,train
+136,1,Parkinson's,train
+137,2,Others (DD),train
+139,1,Parkinson's,train
+140,2,Others (DD),train
+142,2,Others (DD),train
+143,2,Others (DD),train
+144,1,Parkinson's,train
+145,1,Parkinson's,train
+146,1,Parkinson's,train
+147,1,Parkinson's,train
+148,0,Healthy,train
+150,1,Parkinson's,train
+151,1,Parkinson's,train
+152,0,Healthy,train
+153,0,Healthy,train
+157,1,Parkinson's,train
+159,1,Parkinson's,train
+160,0,Healthy,train
+161,2,Others (DD),train
+162,1,Parkinson's,train
+163,1,Parkinson's,train
+164,2,Others (DD),train
+165,0,Healthy,train
+166,1,Parkinson's,train
+167,0,Healthy,train
+168,2,Others (DD),train
+169,1,Parkinson's,train
+170,1,Parkinson's,train
+171,2,Others (DD),train
+172,1,Parkinson's,train
+175,1,Parkinson's,train
+178,2,Others (DD),train
+179,1,Parkinson's,train
+180,1,Parkinson's,train
+183,2,Others (DD),train
+184,0,Healthy,train
+185,1,Parkinson's,train
+186,1,Parkinson's,train
+187,1,Parkinson's,train
+188,2,Others (DD),train
+189,1,Parkinson's,train
+190,1,Parkinson's,train
+191,2,Others (DD),train
+192,1,Parkinson's,train
+193,0,Healthy,train
+195,2,Others (DD),train
+196,2,Others (DD),train
+198,1,Parkinson's,train
+199,0,Healthy,train
+201,1,Parkinson's,train
+202,1,Parkinson's,train
+203,0,Healthy,train
+205,0,Healthy,train
+206,1,Parkinson's,train
+207,2,Others (DD),train
+208,1,Parkinson's,train
+210,1,Parkinson's,train
+212,0,Healthy,train
+213,2,Others (DD),train
+214,0,Healthy,train
+215,1,Parkinson's,train
+216,1,Parkinson's,train
+217,1,Parkinson's,train
+218,1,Parkinson's,train
+220,1,Parkinson's,train
+222,2,Others (DD),train
+223,1,Parkinson's,train
+224,2,Others (DD),train
+225,2,Others (DD),train
+226,1,Parkinson's,train
+227,0,Healthy,train
+228,1,Parkinson's,train
+229,0,Healthy,train
+231,0,Healthy,train
+233,1,Parkinson's,train
+234,1,Parkinson's,train
+236,1,Parkinson's,train
+237,1,Parkinson's,train
+238,2,Others (DD),train
+240,1,Parkinson's,train
+241,2,Others (DD),train
+242,1,Parkinson's,train
+243,1,Parkinson's,train
+244,1,Parkinson's,train
+246,1,Parkinson's,train
+247,0,Healthy,train
+250,0,Healthy,train
+251,0,Healthy,train
+252,1,Parkinson's,train
+253,0,Healthy,train
+254,0,Healthy,train
+255,1,Parkinson's,train
+256,1,Parkinson's,train
+257,1,Parkinson's,train
+258,1,Parkinson's,train
+259,1,Parkinson's,train
+260,1,Parkinson's,train
+261,1,Parkinson's,train
+262,1,Parkinson's,train
+264,1,Parkinson's,train
+265,1,Parkinson's,train
+266,1,Parkinson's,train
+267,1,Parkinson's,train
+268,1,Parkinson's,train
+269,1,Parkinson's,train
+270,1,Parkinson's,train
+271,1,Parkinson's,train
+273,2,Others (DD),train
+274,1,Parkinson's,train
+275,2,Others (DD),train
+276,2,Others (DD),train
+277,1,Parkinson's,train
+279,1,Parkinson's,train
+280,2,Others (DD),train
+281,1,Parkinson's,train
+282,1,Parkinson's,train
+283,0,Healthy,train
+284,0,Healthy,train
+286,1,Parkinson's,train
+287,2,Others (DD),train
+289,1,Parkinson's,train
+290,1,Parkinson's,train
+292,1,Parkinson's,train
+293,1,Parkinson's,train
+294,0,Healthy,train
+295,0,Healthy,train
+296,1,Parkinson's,train
+301,2,Others (DD),train
+304,2,Others (DD),train
+307,1,Parkinson's,train
+309,1,Parkinson's,train
+310,2,Others (DD),train
+311,0,Healthy,train
+314,2,Others (DD),train
+316,1,Parkinson's,train
+318,2,Others (DD),train
+319,0,Healthy,train
+320,0,Healthy,train
+321,2,Others (DD),train
+323,1,Parkinson's,train
+326,2,Others (DD),train
+327,1,Parkinson's,train
+328,1,Parkinson's,train
+329,0,Healthy,train
+330,2,Others (DD),train
+331,1,Parkinson's,train
+333,1,Parkinson's,train
+334,2,Others (DD),train
+335,0,Healthy,train
+336,1,Parkinson's,train
+338,1,Parkinson's,train
+339,1,Parkinson's,train
+340,2,Others (DD),train
+341,1,Parkinson's,train
+342,1,Parkinson's,train
+343,1,Parkinson's,train
+344,1,Parkinson's,train
+345,1,Parkinson's,train
+346,1,Parkinson's,train
+348,1,Parkinson's,train
+349,1,Parkinson's,train
+350,2,Others (DD),train
+351,1,Parkinson's,train
+352,1,Parkinson's,train
+354,1,Parkinson's,train
+355,1,Parkinson's,train
+356,1,Parkinson's,train
+357,1,Parkinson's,train
+358,1,Parkinson's,train
+359,2,Others (DD),train
+360,1,Parkinson's,train
+361,1,Parkinson's,train
+362,1,Parkinson's,train
+364,1,Parkinson's,train
+366,1,Parkinson's,train
+367,2,Others (DD),train
+368,1,Parkinson's,train
+369,1,Parkinson's,train
+371,0,Healthy,train
+373,2,Others (DD),train
+374,1,Parkinson's,train
+375,1,Parkinson's,train
+376,1,Parkinson's,train
+377,1,Parkinson's,train
+378,1,Parkinson's,train
+379,0,Healthy,train
+380,1,Parkinson's,train
+381,1,Parkinson's,train
+382,2,Others (DD),train
+384,1,Parkinson's,train
+386,2,Others (DD),train
+388,1,Parkinson's,train
+389,0,Healthy,train
+390,1,Parkinson's,train
+391,0,Healthy,train
+392,1,Parkinson's,train
+393,1,Parkinson's,train
+396,2,Others (DD),train
+397,2,Others (DD),train
+398,1,Parkinson's,train
+400,1,Parkinson's,train
+402,0,Healthy,train
+404,2,Others (DD),train
+405,1,Parkinson's,train
+406,1,Parkinson's,train
+408,0,Healthy,train
+410,1,Parkinson's,train
+411,1,Parkinson's,train
+412,1,Parkinson's,train
+414,2,Others (DD),train
+417,1,Parkinson's,train
+418,1,Parkinson's,train
+420,0,Healthy,train
+421,2,Others (DD),train
+422,1,Parkinson's,train
+423,2,Others (DD),train
+424,1,Parkinson's,train
+425,1,Parkinson's,train
+428,1,Parkinson's,train
+429,2,Others (DD),train
+431,1,Parkinson's,train
+432,2,Others (DD),train
+433,1,Parkinson's,train
+434,2,Others (DD),train
+436,0,Healthy,train
+437,1,Parkinson's,train
+438,2,Others (DD),train
+439,2,Others (DD),train
+440,1,Parkinson's,train
+442,1,Parkinson's,train
+445,2,Others (DD),train
+448,1,Parkinson's,train
+450,2,Others (DD),train
+452,1,Parkinson's,train
+453,2,Others (DD),train
+454,1,Parkinson's,train
+456,1,Parkinson's,train
+458,1,Parkinson's,train
+459,0,Healthy,train
+462,2,Others (DD),train
+463,0,Healthy,train
+466,0,Healthy,train
+467,1,Parkinson's,train
+469,1,Parkinson's,train
+4,1,Parkinson's,val
+6,1,Parkinson's,val
+10,1,Parkinson's,val
+17,2,Others (DD),val
+18,2,Others (DD),val
+19,1,Parkinson's,val
+30,1,Parkinson's,val
+31,1,Parkinson's,val
+40,1,Parkinson's,val
+47,1,Parkinson's,val
+56,1,Parkinson's,val
+58,2,Others (DD),val
+74,1,Parkinson's,val
+78,0,Healthy,val
+80,0,Healthy,val
+83,1,Parkinson's,val
+87,1,Parkinson's,val
+91,2,Others (DD),val
+102,1,Parkinson's,val
+111,2,Others (DD),val
+118,2,Others (DD),val
+127,1,Parkinson's,val
+132,0,Healthy,val
+133,1,Parkinson's,val
+141,0,Healthy,val
+154,1,Parkinson's,val
+158,2,Others (DD),val
+173,1,Parkinson's,val
+174,1,Parkinson's,val
+177,0,Healthy,val
+182,1,Parkinson's,val
+219,1,Parkinson's,val
+221,1,Parkinson's,val
+230,0,Healthy,val
+235,1,Parkinson's,val
+239,1,Parkinson's,val
+263,1,Parkinson's,val
+278,2,Others (DD),val
+297,2,Others (DD),val
+298,2,Others (DD),val
+299,1,Parkinson's,val
+300,1,Parkinson's,val
+303,1,Parkinson's,val
+305,1,Parkinson's,val
+306,1,Parkinson's,val
+315,2,Others (DD),val
+322,1,Parkinson's,val
+324,1,Parkinson's,val
+325,1,Parkinson's,val
+337,0,Healthy,val
+347,1,Parkinson's,val
+365,1,Parkinson's,val
+370,0,Healthy,val
+401,1,Parkinson's,val
+403,1,Parkinson's,val
+407,0,Healthy,val
+409,1,Parkinson's,val
+416,0,Healthy,val
+426,1,Parkinson's,val
+427,0,Healthy,val
+430,1,Parkinson's,val
+435,1,Parkinson's,val
+443,1,Parkinson's,val
+444,0,Healthy,val
+446,1,Parkinson's,val
+447,1,Parkinson's,val
+451,2,Others (DD),val
+457,0,Healthy,val
+464,1,Parkinson's,val
+468,1,Parkinson's,val
+1,0,Healthy,test
+12,1,Parkinson's,test
+16,2,Others (DD),test
+20,1,Parkinson's,test
+23,2,Others (DD),test
+25,1,Parkinson's,test
+26,1,Parkinson's,test
+32,2,Others (DD),test
+34,0,Healthy,test
+43,2,Others (DD),test
+46,0,Healthy,test
+57,1,Parkinson's,test
+61,1,Parkinson's,test
+64,2,Others (DD),test
+67,1,Parkinson's,test
+71,1,Parkinson's,test
+73,1,Parkinson's,test
+76,1,Parkinson's,test
+77,2,Others (DD),test
+79,2,Others (DD),test
+85,1,Parkinson's,test
+94,1,Parkinson's,test
+95,1,Parkinson's,test
+105,1,Parkinson's,test
+114,2,Others (DD),test
+117,2,Others (DD),test
+125,1,Parkinson's,test
+138,2,Others (DD),test
+149,1,Parkinson's,test
+155,1,Parkinson's,test
+156,1,Parkinson's,test
+176,2,Others (DD),test
+181,1,Parkinson's,test
+194,1,Parkinson's,test
+197,1,Parkinson's,test
+200,2,Others (DD),test
+204,0,Healthy,test
+209,2,Others (DD),test
+211,1,Parkinson's,test
+232,0,Healthy,test
+245,1,Parkinson's,test
+248,1,Parkinson's,test
+249,1,Parkinson's,test
+272,0,Healthy,test
+285,0,Healthy,test
+288,2,Others (DD),test
+291,2,Others (DD),test
+302,2,Others (DD),test
+308,0,Healthy,test
+312,1,Parkinson's,test
+313,1,Parkinson's,test
+317,2,Others (DD),test
+332,1,Parkinson's,test
+353,1,Parkinson's,test
+363,1,Parkinson's,test
+372,1,Parkinson's,test
+383,1,Parkinson's,test
+385,1,Parkinson's,test
+387,1,Parkinson's,test
+394,1,Parkinson's,test
+395,1,Parkinson's,test
+399,2,Others (DD),test
+413,1,Parkinson's,test
+415,1,Parkinson's,test
+419,0,Healthy,test
+441,1,Parkinson's,test
+449,0,Healthy,test
+455,0,Healthy,test
+460,1,Parkinson's,test
+461,1,Parkinson's,test
+465,1,Parkinson's,test
